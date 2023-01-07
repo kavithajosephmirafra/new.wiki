@@ -1,4 +1,4 @@
-# What is serial protocols?
+## What is serial protocols?
 - Serial communication is a commonly used method with which to exchange data between computers and peripheral devices. Serial transmission between the sender and receiver are subject to strict protocols which provide security and reliability and have led to its longevity and it's examples are SPI,I2C,RS232 etc.
 - Used in shorter distances and Serial communication is the preferred method when dealing with circuits or processors with a limited number of I/O pins.
 
@@ -14,7 +14,7 @@
 - Half Duplex mode permits the source and destination to both be active, but not simultaneously. Transmission only occurs in one direction at a time. A case in point can be seen when using the Internet. When you make a request from your computer for a webpage, the server processes the request. It then becomes the sender when returning the information to your computer, which is now the receiver.
 - Full Duplex mode is the world’s most widely used form of serial communication. Source and destination are both active and can send and receive data simultaneously. Your smartphone is a prime example of full duplex mode in action.
 
-# What is parallel protocols?
+## What is parallel protocols?
 - More I/O lines are needed to implement parallel communication. When data is sent in a block of 8,16 or 32 bits, each bit needs its own physical I/O line. The speed of parallel transfer is faster than serial transmission but needs a larger number of I/O lines. Parallel data transfer is used in personal computers to exchange data with internal components such as the random access memory (RAM) or the CPU.
 
 ![image](https://user-images.githubusercontent.com/110448056/208593772-74eeb0f6-e1eb-41db-a484-09a159f27400.png)
@@ -22,7 +22,7 @@
                                 Fig.2 Working of Parallel Protocols
 
 
-# Difference between Serial and Parallel Protocols:
+ ## Difference between Serial and Parallel Protocols:
 
 Serial Bus | Parallel Bus
 -- | --
@@ -69,7 +69,7 @@ Example: Computer to Computer | Example: Computer to multifunction printer
 
 ---
 
-13. Protected variables can be get by other classes.  
+## Protected variables can be get by other classes:  
 
 Protected variables can be assessed by using set() and get() method. In parent class protected (variable) should set.(variable) and we can access that variable in child class using get.(variable).  
 
@@ -85,7 +85,8 @@ Example:
        class dryfruits extend fruit;
        get.(a);
        endclass  
-
+  
+## Print Table using do_print() Method:
 
 ![rand_seq](https://user-images.githubusercontent.com/110448382/211132438-1e074940-5654-45f8-a706-419744d2344b.png)  
 
